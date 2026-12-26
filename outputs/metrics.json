@@ -1,0 +1,34 @@
+{
+  "dataset_shape": [
+    1200,
+    7
+  ],
+  "optimal_k_silhouette": 4,
+  "dbscan_eps": 0.505,
+  "algorithms": [
+    {
+      "algorithm": "KMeans (k=4)",
+      "n_clusters": 4,
+      "noise_pct": 0.0,
+      "silhouette": 0.7072,
+      "calinski_harabasz": 4693.12,
+      "davies_bouldin": 0.4298
+    },
+    {
+      "algorithm": "Agglomerative Ward (k=4)",
+      "n_clusters": 4,
+      "noise_pct": 0.0,
+      "silhouette": 0.7064,
+      "calinski_harabasz": 4638.19,
+      "davies_bouldin": 0.4357
+    },
+    {
+      "algorithm": "DBSCAN (eps=0.505)",
+      "n_clusters": 4,
+      "noise_pct": 4.42,
+      "silhouette": 0.7345,
+      "calinski_harabasz": 6589.03,
+      "davies_bouldin": 0.3792
+    }
+  ]
+}

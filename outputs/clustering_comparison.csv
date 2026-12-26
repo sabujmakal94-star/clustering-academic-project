@@ -1,0 +1,4 @@
+algorithm,n_clusters,noise_pct,silhouette,calinski_harabasz,davies_bouldin
+KMeans (k=4),4,0.0,0.7072,4693.12,0.4298
+Agglomerative Ward (k=4),4,0.0,0.7064,4638.19,0.4357
+DBSCAN (eps=0.505),4,4.42,0.7345,6589.03,0.3792
